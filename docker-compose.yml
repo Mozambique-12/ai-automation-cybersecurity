@@ -1,0 +1,25 @@
+services:
+  ai-security-dashboard:
+    build: .
+    container_name: aisec-dashboard
+    network_mode: host
+    volumes:
+      - ./data:/app/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - AI_SEC_DATA_DIR=/app/data
+    restart: unless-stopped
+
+  parrot-node:
+    image: parrotsec/core:latest
+    container_name: aisec-parrot-node
+    network_mode: host
+    command: ["sleep", "infinity"]
+    restart: unless-stopped
+
+  kali-node:
+    image: kalilinux/kali-rolling:latest
+    container_name: aisec-kali-node
+    network_mode: host
+    command: ["sleep", "infinity"]
+    restart: unless-stopped

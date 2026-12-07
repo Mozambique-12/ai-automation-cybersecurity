@@ -1,0 +1,35 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime Investigation Data, Forensic Reports & Loot (NEVER COMMIT)
+data/
+osint_reports/
+arsenal_loot/
+saved_states/
+geo-exports/
+geo_exports/
+studio_workspaces/
+*.pdf
+*.kml
+*_gmaps.html
+_ocr_prepped.png
+_last_screenshot_debug.png
+direct_pull.log
+direct_pull.pid
+
+# Model Weights & Local Secrets
+*.gguf
+*.safetensors
+*.bin
+.env
+*.pem
+*.key
+_browser_pasted_image.png
+_browser_pasted_script.txt
