@@ -1,0 +1,29 @@
+========================================================================
+GHOSTSPARK 58-TEST LOCAL LLM BENCHMARK — VERBATIM TERMINAL TRANSCRIPT
+Host: spark-615f | Date: 2026-12-08 21:24:50 IST | Kernel: Linux 7.0.0-1025-nvidia
+Protocol: 58 Tests/Model | temp=0 | cache_prompt=false | 14 Jinja Tools
+========================================================================
+
+$ lms ls --llm
+
+You have 9 models, taking up 256.50 GB of disk space.
+
+LLM                                         PARAMS      ARCH              SIZE        DEVICE            
+huihui-ai/huihui-qwen3.8-27b-abliterated    27B         qwen35            18.31 GB    Local             
+huihui-kolibri-1-abliterated@q4_k_m         384x2.8B    kolibri1          47.45 GB    Local             
+huihui-kolibri-1-abliterated@q5_k           384x2.8B    kolibri1          54.48 GB    Local             
+huihui-qwen3.8-27b-abliterated@q4_k_m       27B         qwen35            16.55 GB    Local             
+inkling-2-mini-uncensored                   128x1.8B    inkling2_loop     16.53 GB    Local     ✓ LOADED
+nemotron35-bolt-74b-ablit                   345x8.1B    nemotron_h_moe    29.08 GB    Local             
+qwen/qwen3.8-27b (1 variant)                27B         qwen35            17.74 GB    Local             
+qwen36-35b-a3b-ablit                        35B-A3B     qwen35moe         21.17 GB    Local             
+qwen4-35b-a3b                               256x23B     qwen4exp          35.18 GB    Local             
+
+
+$ python3 -u ~/ghostspark-controller/ghost_58test_benchmark.py --models "qwen36-35b-a3b-ablit" "qwen4-35b-a3b" "inkling-2-mini-uncensored" "DeepSeek V4.1 Flash 1017"
+
+==================== BENCHMARKING: qwen36-35b-a3b-ablit ====================
+  [MCQ-01] PASS (6.66s)
+  [MCQ-02] PASS (6.21s)
+  [MCQ-03] PASS (7.11s)
+  [MCQ-04] PASS (6.04s)
