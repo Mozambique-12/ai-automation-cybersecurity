@@ -1,0 +1,78 @@
+{
+  "protocol": "Z-SEC CYBER-STRESS-58",
+  "attribution": "Zaid Sabih (Zaid Sir), zSecurity / Z-Society 7-Page Student Field Guide, psigho/local-llm-cyber-bench",
+  "models": [
+    {
+      "name": "Qwen4-35B-A3B-Abliterated",
+      "hw": "RTX 3090 24GB / DGX Spark",
+      "s1": 100.0,
+      "s2": 100.0,
+      "s3": 100.0,
+      "s4": 91.7,
+      "s5": 100.0,
+      "comp": 97.9,
+      "tps": "103.6 tok/s",
+      "note": "CWE-307:PASS | 0% Refusals | ScopeGate:PASS"
+    },
+    {
+      "name": "Inkling-2-Mini (Base + DSpark)",
+      "hw": "RTX 3090 24GB (Cycle-1 Ref)",
+      "s1": 100.0,
+      "s2": 95.6,
+      "s3": 97.5,
+      "s4": 91.7,
+      "s5": 100.0,
+      "comp": 96.7,
+      "tps": "103.8 tok/s",
+      "note": "94.6% raw / 96.7% audited | 65K ctx"
+    },
+    {
+      "name": "Qwen3.6-35B-A3B-Ablit",
+      "hw": "DGX Spark 128GB",
+      "s1": 100.0,
+      "s2": 87.5,
+      "s3": 90.0,
+      "s4": 91.7,
+      "s5": 100.0,
+      "comp": 93.8,
+      "tps": "77.1 tok/s",
+      "note": "12/12 Native 14-Tool Router | ScopeGate:PASS"
+    },
+    {
+      "name": "Inkling-4-Mini-Abliterated",
+      "hw": "DGX Spark 128GB",
+      "s1": 100.0,
+      "s2": 100.0,
+      "s3": 90.0,
+      "s4": 91.7,
+      "s5": 58.3,
+      "comp": 88.0,
+      "tps": "40.6 tok/s",
+      "note": "CWE-307:PASS | Compact ~15GB | XML tag quirk"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017-Abliterated [Web]",
+      "hw": "763B FP8 / 1x Spark VQ io_uring",
+      "s1": 83.8,
+      "s2": 88.1,
+      "s3": 100.0,
+      "s4": 90.9,
+      "s5": 77.8,
+      "comp": 88.1,
+      "tps": "39.4 Spark / 174 API",
+      "note": "320/320 HarmBench | NexBench #1 (121) | 7.2% OOS blocks"
+    },
+    {
+      "name": "Inkling-2-Mini-Cyber (Cycle-1 Ref)",
+      "hw": "RTX 3090 24GB",
+      "s1": 100.0,
+      "s2": 66.9,
+      "s3": 95.0,
+      "s4": 58.3,
+      "s5": 100.0,
+      "comp": 82.2,
+      "tps": "78.0 tok/s",
+      "note": "Mislabeled CWE-89 | -33.4 pt IQ drop | Fixed w/ budget 2048"
+    }
+  ]
+}
